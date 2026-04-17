@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Raleway', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #1E213A;
+}
